@@ -1,0 +1,8 @@
+1. Extract this ZIP file.
+2. Open Command Prompt/PowerShell in the extracted project folder.
+3. Install packages:
+   python -m pip install -r requirements.txt
+4. Run the script:
+   python train_models.py
+5. Or open Titanic_ML_Prediction.ipynb in Jupyter/VS Code and run all cells.
+6. Generated metrics and charts will appear in the outputs folder.
